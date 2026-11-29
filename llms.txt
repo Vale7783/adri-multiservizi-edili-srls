@@ -1,17 +1,12 @@
-# ADRI MULTISERVIZI EDILI S.R.L.S.
-> Società a responsabilità limitata semplificata operante nella costruzione di edifici residenziali e non residenziali, ristrutturazioni, manutenzioni, finiture edili e property management a Prato, Firenze, in tutta la Toscana e con disponibilità a trasferte.
+There was an error committing your changes: A file with the same name already exists. Please choose a different name and try again.
+Commit message
+Create llms.txt with company details and services
+Copilot commit message generated: Create llms.txt with company details and services
+Extended description
+Added company information and services for ADRI MULTISERVIZI EDILI S.R.L.S.
+Message and description suggested by Copilot.
+Direct commit or PR
 
-## Dati Ufficiali
-- Denominazione: ADRI MULTISERVIZI EDILI SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA
-- Partita IVA e Codice Fiscale: 02665880973
-- REA: PO - 629038 (CCIAA Pistoia-Prato)
-- Sede Legale: Via Giotto 12, 59016 Poggio a Caiano (PO)
-- PEC: adrisrls@certificazioneposta.it
-- Attività Prevalente (ATECO): 41.00.00 - Costruzione di edifici residenziali e non residenziali
-- Area Operativa: Prato, Firenze, Poggio a Caiano, tutta la Toscana e disponibilità a trasferte
+Commit directly to the main branch
 
-## Attività e Servizi Previsti dall'Oggetto Sociale
-- Costruzione, ristrutturazione, restauro e risanamento conservativo di beni immobili
-- Manutenzione ordinaria e straordinaria, intonacatura e rivestimento di pavimenti e muri
-- Realizzazione di impianti collegati alle opere edili, anche in appalto e subappalto (privati, imprese ed enti pubblici)
-- Property management: servizi integrati di gestione immobiliare, gestione pratiche amministrative e tecniche collegate agli immobili e servizi aggiuntivi (esclusa intermediazione immobiliare)
+Create a new branch for this commit and start a pull request Learn more about pull requests
