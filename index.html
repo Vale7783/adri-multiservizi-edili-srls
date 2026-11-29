@@ -1,13 +1,11 @@
 <!DOCTYPE html>
-<html lang="it" class="scroll-smooth">
+<html lang="it">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ADRI Multiservizi Edili S.r.l.s. | Costruzioni, Ristrutturazioni e Property Management</title>
   <meta name="description" content="ADRI Multiservizi Edili S.r.l.s. (P.IVA 02665880973, REA PO-629038): costruzione, ristrutturazione, restauro, intonacatura, rivestimenti, impianti, opere edili e property management a Prato, Firenze, in tutta la Toscana e con disponibilità a trasferte." />
-  <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Dati Strutturati JSON-LD per Agenti AI e Motori di Ricerca -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -44,23 +42,6 @@
           "Intonacatura e rivestimento di pavimenti e muri",
           "Realizzazione impianti e opere edili in appalto e subappalto",
           "Property management e gestione integrata di beni immobili"
-        ],
-        "makesOffer": [
-          {
-            "@type": "Offer",
-            "name": "Sopralluogo tecnico e preventivo dettagliato",
-            "price": "0",
-            "priceCurrency": "EUR"
-          },
-          {
-            "@type": "Offer",
-            "name": "Ristrutturazione bagno e opere edili chiavi in mano",
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "minPrice": "4500",
-              "priceCurrency": "EUR"
-            }
-          }
         ]
       },
       {
@@ -79,54 +60,339 @@
     ]
   }
   </script>
-</head>
-<body class="bg-slate-50 text-slate-900 antialiased">
 
-  <!-- HEADER -->
-  <header class="bg-slate-950 text-white sticky top-0 z-30 border-b border-slate-800 shadow-md">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: #020617;
+      color: #ffffff;
+      padding: 16px 0;
+      border-bottom: 1px solid #1e293b;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand-title { color: #fbbf24; font-weight: 800; font-size: 1.1rem; display: block; }
+    .brand-sub { color: #94a3b8; font-size: 0.8rem; display: block; }
+    nav { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+    nav a { color: #cbd5e1; text-decoration: none; font-size: 0.9rem; }
+    nav a:hover { color: #fbbf24; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-amber { background: #fbbf24; color: #020617; }
+    .btn-green { background: #059669; color: #ffffff; }
+    .btn-ghost { background: transparent; color: #ffffff; border: 1px solid #475569; }
+
+    .hero {
+      background: #020617;
+      color: #ffffff;
+      padding: 48px 0;
+      border-bottom: 1px solid #1e293b;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+      align-items: start;
+    }
+    .hero h1 { font-size: 2.1rem; line-height: 1.2; margin: 12px 0 14px; }
+    .hero p { color: #cbd5e1; margin-bottom: 20px; }
+    .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .pill {
+      display: inline-block;
+      background: rgba(251, 191, 36, 0.15);
+      color: #fde68a;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .box-dark {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 14px;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #e2e8f0;
+    }
+    .box-dark h2 { color: #fbbf24; font-size: 1rem; margin-bottom: 12px; text-transform: uppercase; }
+    .box-dark p { margin-bottom: 8px; color: #cbd5e1; }
+
+    section.sec { padding: 48px 0; border-bottom: 1px solid #e2e8f0; }
+    section.sec h2 { font-size: 1.65rem; margin-bottom: 10px; color: #0f172a; }
+    .lead { color: #475569; margin-bottom: 24px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; color: #0f172a; }
+    .card p { font-size: 0.92rem; color: #475569; }
+    .tag { display: inline-block; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: #b45309; }
+
+    .form-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 16px;
+      padding: 24px;
+      max-width: 760px;
+    }
+    .row-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .field { margin-bottom: 14px; }
+    label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 5px; color: #1e293b; }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #94a3b8;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-family: inherit;
+      background: #ffffff;
+      color: #0f172a;
+    }
+    .check-line { display: flex; gap: 8px; align-items: flex-start; font-size: 0.82rem; color: #475569; margin: 12px 0; }
+    .check-line input { width: auto; margin-top: 3px; }
+    #err-box { color: #b91c1c; font-size: 0.85rem; font-weight: 700; margin-bottom: 10px; display: none; }
+    .form-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    footer {
+      background: #020617;
+      color: #94a3b8;
+      padding: 28px 0;
+      font-size: 0.84rem;
+    }
+    footer strong { color: #ffffff; display: block; margin-bottom: 6px; }
+    footer p { margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap top-bar">
       <div>
-        <span class="font-bold text-base sm:text-xl tracking-tight text-amber-400">ADRI MULTISERVIZI EDILI S.R.L.S.</span>
-        <span class="block text-xs text-slate-400">Prato • Firenze • Toscana &amp; Trasferte • P.IVA 02665880973</span>
+        <span class="brand-title">ADRI MULTISERVIZI EDILI S.R.L.S.</span>
+        <span class="brand-sub">Prato • Firenze • Toscana &amp; Trasferte • P.IVA 02665880973</span>
       </div>
-      <nav class="hidden lg:flex items-center gap-6 text-sm text-slate-300">
-        <a href="#attivita" class="hover:text-amber-400 transition">Attività</a>
-        <a href="#lavori" class="hover:text-amber-400 transition">Prima e Dopo</a>
-        <a href="#property" class="hover:text-amber-400 transition">Property Management</a>
-        <a href="#metodo" class="hover:text-amber-400 transition">Come Lavoriamo</a>
-        <a href="#preventivo" class="hover:text-amber-400 transition">Preventivo</a>
+      <nav>
+        <a href="#attivita">Attività</a>
+        <a href="#property">Property Management</a>
+        <a href="#metodo">Come Lavoriamo</a>
+        <a href="#preventivo" class="btn btn-amber">Richiedi Preventivo</a>
       </nav>
-      <a href="#preventivo" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition whitespace-nowrap">
-        Richiedi Preventivo
-      </a>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section class="bg-slate-950 text-white py-16 sm:py-24">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-      <div class="lg:col-span-7">
-        <span class="inline-block px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-xs font-medium mb-4">
-          Prato • Firenze • Tutta la Toscana • Disponibili anche a trasferte
-        </span>
-        <h1 class="text-3xl sm:text-5xl font-bold leading-tight">
-          Costruzioni, ristrutturazioni e gestione integrata degli immobili.
-        </h1>
-        <p class="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed">
-          Con sede legale a <strong>Poggio a Caiano (PO)</strong>, ADRI Multiservizi Edili S.r.l.s. opera a <strong>Prato, Firenze e in tutta la Toscana</strong> — con <strong>disponibilità anche a trasferte</strong> — nella costruzione di edifici residenziali e non residenziali, ristrutturazioni, manutenzioni, finiture edili e servizi di property management.
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">Prato • Firenze • Tutta la Toscana • Trasferte</span>
+        <h1>Costruzioni, ristrutturazioni e gestione integrata degli immobili.</h1>
+        <p>
+          Con sede legale a <strong>Poggio a Caiano (PO)</strong>, ADRI Multiservizi Edili S.r.l.s. opera a <strong>Prato, Firenze e in tutta la Toscana</strong> — con <strong>disponibilità anche a trasferte</strong> — nella costruzione di edifici residenziali e non residenziali, ristrutturazioni, manutenzioni, finiture edili e property management.
         </p>
-        <div class="mt-8 flex flex-col sm:flex-row gap-4">
-          <a href="#preventivo" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold px-6 py-3.5 rounded-xl text-center transition">
-            Prenota Sopralluogo o Preventivo
-          </a>
-          <a href="#lavori" class="border border-slate-700 hover:border-slate-500 text-white px-6 py-3.5 rounded-xl text-center transition">
-            Guarda i Lavori Prima e Dopo
-          </a>
+        <div class="hero-btns">
+          <a href="#preventivo" class="btn btn-amber">Prenota Sopralluogo o Preventivo</a>
+          <a href="https://wa.me/393715132220?text=Buongiorno%2C%20vorrei%20informazioni%20su%20ADRI%20Multiservizi%20Edili%20S.r.l.s." target="_blank" rel="noopener noreferrer" class="btn btn-green">Scrivi su WhatsApp</a>
+          <a href="#attivita" class="btn btn-ghost">Scopri le Attività</a>
         </div>
       </div>
 
-      <div class="lg:col-span-5 bg-slate-900 p-6 sm:p-8 rounded-2xl border border-slate-800 space-y-4 text-sm">
-        <h2 class="text-base font-bold text-amber-400 uppercase tracking-wider">Dati Societari e Copertura</h2>
-        <div class="space-y-2 text-slate-300 border-t border-slate-800 pt-3">
-          <p><strong class="text-white">Denominazione:</strong> ADRI MULTISERVIZI EDILI S.R.L.S.</p>
-          <p><strong class="text-
+      <div class="box-dark">
+        <h2>Dati Societari e Copertura</h2>
+        <p><strong>Denominazione:</strong> ADRI MULTISERVIZI EDILI SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA</p>
+        <p><strong>Sede Legale:</strong> Via Giotto 12, 59016 Poggio a Caiano (PO)</p>
+        <p><strong>C.F. / P.IVA:</strong> 02665880973</p>
+        <p><strong>REA:</strong> PO - 629038 (CCIAA Pistoia-Prato)</p>
+        <p><strong>ATECO prevalente:</strong> 41.00.00</p>
+        <p><strong>Telefono / WhatsApp:</strong> +39 371 513 2220</p>
+        <p><strong>PEC:</strong> adrisrls@certificazioneposta.it</p>
+        <p><strong>Copertura:</strong> Prato, Firenze, Toscana e trasferte</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="attivita" class="sec">
+    <div class="wrap">
+      <h2>Opere edili, ristrutturazioni e manutenzioni</h2>
+      <p class="lead">Interventi su edifici residenziali e non residenziali, anche in appalto e subappalto, incluse finiture e impianti.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>Costruzione, Ristrutturazione e Restauro</h3>
+          <p>Costruzione di edifici residenziali e non residenziali, ristrutturazioni, restauro e risanamento conservativo.</p>
+          <span class="tag">Soluzioni su misura e chiavi in mano</span>
+        </div>
+        <div class="card">
+          <h3>Manutenzioni, Intonaci e Rivestimenti</h3>
+          <p>Manutenzione ordinaria e straordinaria, intonacatura, rivestimento pavimenti e muri e relativi impianti.</p>
+          <span class="tag">Rifacimento bagni e finiture a partire da 4.500 €</span>
+        </div>
+        <div class="card">
+          <h3>Appalti e Subappalti</h3>
+          <p>Esecuzione di opere edili in genere per committenti privati, imprese ed enti pubblici.</p>
+          <span class="tag">Prato, Firenze, Toscana &amp; trasferte</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="property" class="sec">
+    <div class="wrap">
+      <h2>Property Management e gestione immobiliare</h2>
+      <p class="lead">Servizi integrati per la gestione e amministrazione di immobili urbani e rurali, pratiche amministrative e tecniche collegate e servizi aggiuntivi (esclusa l'intermediazione immobiliare).</p>
+    </div>
+  </section>
+
+  <section id="metodo" class="sec">
+    <div class="wrap">
+      <h2>Come lavoriamo in 3 fasi</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>1. Sopralluogo Tecnico</h3>
+          <p>Rilievo e verifica delle esigenze edili, impiantistiche o gestionali sull'immobile.</p>
+        </div>
+        <div class="card">
+          <h3>2. Offerta Trasparente</h3>
+          <p>Preventivo chiaro e dettagliato con lavorazioni, tempistiche e condizioni.</p>
+        </div>
+        <div class="card">
+          <h3>3. Esecuzione e Consegna</h3>
+          <p>Realizzazione dei lavori o dei servizi programmati fino alla consegna finale.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="preventivo" class="sec">
+    <div class="wrap">
+      <h2>Richiedi un Sopralluogo o Preventivo</h2>
+      <p class="lead">Compila i campi per inviare la richiesta su <strong>WhatsApp</strong> o via <strong>Email</strong> (<code>adrisrls@certificazioneposta.it</code>).</p>
+
+      <div class="form-card">
+        <form id="quote-form" action="https://formsubmit.co/adrisrls@certificazioneposta.it" method="POST">
+          <input type="hidden" name="_subject" value="Nuova Richiesta Sopralluogo o Preventivo - ADRI Multiservizi Edili S.r.l.s." />
+          <input type="hidden" name="_captcha" value="false" />
+
+          <div class="row-2">
+            <div class="field">
+              <label for="q-name">Nome e Cognome / Azienda *</label>
+              <input type="text" id="q-name" name="Nome_o_Azienda" required placeholder="Mario Rossi / Azienda" />
+            </div>
+            <div class="field">
+              <label for="q-email">La tua Email *</label>
+              <input type="email" id="q-email" name="email" required placeholder="tua.email@esempio.it" />
+            </div>
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="q-city">Comune / Località o Trasferta *</label>
+              <input type="text" id="q-city" name="Localita_o_Trasferta" required placeholder="Prato, Firenze, Toscana o Trasferta" />
+            </div>
+            <div class="field">
+              <label for="q-phone">Telefono *</label>
+              <input type="text" id="q-phone" name="Telefono" required placeholder="+39 371 513 2220" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="q-type">Tipo di intervento / servizio *</label>
+            <select id="q-type" name="Servizio">
+              <option value="Costruzione / Ristrutturazione completa">Costruzione / Ristrutturazione completa</option>
+              <option value="Manutenzioni / Intonaci / Rivestimenti / Impianti">Manutenzioni / Intonaci / Rivestimenti / Impianti</option>
+              <option value="Appalto / Subappalto opere edili">Appalto / Subappalto opere edili</option>
+              <option value="Property management e gestione immobiliare">Property management e gestione immobiliare</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="q-notes">Descrizione breve dei lavori o dell'immobile</label>
+            <textarea id="q-notes" name="Note" rows="3" placeholder="Metri quadri, tipologia immobile, località/trasferta e tempistiche..."></textarea>
+          </div>
+
+          <label class="check-line">
+            <input type="checkbox" id="q-privacy" required />
+            <span>Acconsento al trattamento dei dati personali ai sensi del Reg. UE 2016/679 (GDPR) per rispondere alla richiesta.</span>
+          </label>
+
+          <div id="err-box"></div>
+
+          <div class="form-btns">
+            <button type="button" id="wa-btn" class="btn btn-green">Invia su WhatsApp</button>
+            <button type="submit" class="btn btn-amber">Invia via Email</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <strong>ADRI MULTISERVIZI EDILI SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA</strong>
+      <p>Sede legale: Via Giotto 12, 59016 Poggio a Caiano (PO) • C.F. e P.IVA: 02665880973 • REA: PO - 629038 (CCIAA Pistoia-Prato)</p>
+      <p>Capitale sociale: € 100,00 i.v. • PEC: adrisrls@certificazioneposta.it • Telefono / WhatsApp: +39 371 513 2220</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("wa-btn").addEventListener("click", function () {
+      var name = document.getElementById("q-name").value.trim();
+      var email = document.getElementById("q-email").value.trim();
+      var city = document.getElementById("q-city").value.trim();
+      var phone = document.getElementById("q-phone").value.trim();
+      var type = document.getElementById("q-type").value;
+      var notes = document.getElementById("q-notes").value.trim();
+      var privacy = document.getElementById("q-privacy").checked;
+      var err = document.getElementById("err-box");
+
+      if (!name || !email || !city || !phone || !privacy) {
+        err.textContent = "Compila Nome/Azienda, Email, Località, Telefono e spunta la casella GDPR.";
+        err.style.display = "block";
+        return;
+      }
+
+      err.style.display = "none";
+      var msg =
+        "Buongiorno ADRI Multiservizi Edili S.r.l.s., richiedo informazioni/preventivo:\n" +
+        "- Nominativo/Azienda: " + name + "\n" +
+        "- Email: " + email + "\n" +
+        "- Telefono: " + phone + "\n" +
+        "- Località/Trasferta: " + city + "\n" +
+        "- Servizio: " + type + "\n" +
+        "- Note: " + (notes || "Nessuna nota aggiuntiva");
+
+      window.open("https://wa.me/393715132220?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
+    });
+  </script>
+</body>
+</html>
