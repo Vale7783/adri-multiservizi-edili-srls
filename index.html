@@ -262,64 +262,64 @@
     </div>
   </section>
 
-  <!-- PREVENTIVO E SOPRALLUOGO (SCELTA DIRETTA WHATSAPP / EMAIL) -->
+  <!-- PREVENTIVO E SOPRALLUOGO (INVIO DIRETTO EMAIL A edilcontrolsuite.support@gmail.com) -->
   <section id="preventivo" class="py-16 sm:py-20">
     <div class="max-w-3xl mx-auto px-4 sm:px-6">
       <div class="bg-white p-8 rounded-3xl shadow-md border border-slate-200">
         <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Richiedi un Sopralluogo o Preventivo</h2>
-        <p class="mt-2 text-sm text-slate-600">Operiamo a <strong>Prato, Firenze, in tutta la Toscana e in trasferta</strong>. Compila i campi obbligatori, spunta la privacy e scegli subito se inviare tramite <strong>WhatsApp</strong> oppure tramite <strong>Email</strong> (<strong>edilcontrolsuite.support@gmail.com</strong>).</p>
+        <p class="mt-2 text-sm text-slate-600">Operiamo a <strong>Prato, Firenze, in tutta la Toscana e in trasferta</strong>. Compila i campi, inserisci la tua email e invia la richiesta direttamente a <strong>edilcontrolsuite.support@gmail.com</strong>.</p>
 
-        <form id="quote-form" class="mt-6 space-y-4 text-sm">
+        <form action="https://formsubmit.co/edilcontrolsuite.support@gmail.com" method="POST" class="mt-6 space-y-4 text-sm">
+          <input type="hidden" name="_subject" value="Nuova Richiesta Sopralluogo o Preventivo - ADRI Multiservizi Edili S.r.l.s." />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <label class="block font-medium text-slate-700 mb-1">Nome e Cognome / Azienda *</label>
-              <input type="text" id="q-name" required placeholder="Mario Rossi / Azienda" class="w-full px-4 py-2.5 rounded-xl border border-slate-300" />
+              <input type="text" name="Nome_o_Azienda" required placeholder="Mario Rossi / Azienda" class="w-full px-4 py-2.5 rounded-xl border border-slate-300" />
             </div>
             <div>
-              <label class="block font-medium text-slate-700 mb-1">Comune / Località o Trasferta *</label>
-              <input type="text" id="q-city" required placeholder="Es. Prato, Firenze, Toscana o Trasferta" class="w-full px-4 py-2.5 rounded-xl border border-slate-300" />
+              <label class="block font-medium text-slate-700 mb-1">La tua Email *</label>
+              <input type="email" name="email" required placeholder="tua.email@esempio.it" class="w-full px-4 py-2.5 rounded-xl border border-slate-300" />
             </div>
           </div>
+
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label class="block font-medium text-slate-700 mb-1">Email o Telefono di riferimento *</label>
-              <input type="text" id="q-contact" required placeholder="nome@email.it o telefono" class="w-full px-4 py-2.5 rounded-xl border border-slate-300" />
+              <label class="block font-medium text-slate-700 mb-1">Comune / Località o Trasferta *</label>
+              <input type="text" name="Localita_o_Trasferta" required placeholder="Es. Prato, Firenze, Toscana o Trasferta" class="w-full px-4 py-2.5 rounded-xl border border-slate-300" />
             </div>
             <div>
-              <label class="block font-medium text-slate-700 mb-1">Tipo di intervento / servizio *</label>
-              <select id="q-type" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white">
-                <option value="Costruzione / Ristrutturazione completa">Costruzione / Ristrutturazione completa</option>
-                <option value="Bagno / Esterni / Tetti / Pavimentazioni">Bagno / Esterni / Tetti / Pavimentazioni</option>
-                <option value="Appalto / Subappalto opere edili e impianti">Appalto / Subappalto opere edili e impianti</option>
-                <option value="Property management e gestione immobiliare">Property management e gestione immobiliare</option>
-              </select>
+              <label class="block font-medium text-slate-700 mb-1">Telefono *</label>
+              <input type="text" name="Telefono" required placeholder="Es. 333 1234567" class="w-full px-4 py-2.5 rounded-xl border border-slate-300" />
             </div>
           </div>
+
+          <div>
+            <label class="block font-medium text-slate-700 mb-1">Tipo di intervento / servizio *</label>
+            <select name="Servizio" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white">
+              <option value="Costruzione / Ristrutturazione completa">Costruzione / Ristrutturazione completa</option>
+              <option value="Bagno / Esterni / Tetti / Pavimentazioni">Bagno / Esterni / Tetti / Pavimentazioni</option>
+              <option value="Appalto / Subappalto opere edili e impianti">Appalto / Subappalto opere edili e impianti</option>
+              <option value="Property management e gestione immobiliare">Property management e gestione immobiliare</option>
+            </select>
+          </div>
+
           <div>
             <label class="block font-medium text-slate-700 mb-1">Descrizione breve dei lavori o dell'immobile</label>
-            <textarea id="q-notes" rows="3" placeholder="Indica metri quadri indicativi, tipologia di immobile, località/trasferta e tempistiche desiderate..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300"></textarea>
+            <textarea name="Note" rows="3" placeholder="Indica metri quadri indicativi, tipologia di immobile, località/trasferta e tempistiche desiderate..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300"></textarea>
           </div>
+
           <label class="flex items-start gap-2 text-xs text-slate-600">
-            <input type="checkbox" id="q-privacy" required class="mt-0.5" />
+            <input type="checkbox" required class="mt-0.5" />
             <span>Acconsento al trattamento dei dati personali ai sensi del Reg. UE 2016/679 (GDPR) esclusivamente per rispondere alla richiesta di sopralluogo o preventivo.</span>
           </label>
 
-          <p id="form-error" class="hidden text-xs font-semibold text-red-600"></p>
-
-          <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <button type="button" onclick="sendViaChannel('whatsapp')" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-4 rounded-xl transition">
-              Invia tramite WhatsApp
-            </button>
-            <button type="button" onclick="sendViaChannel('email')" class="w-full bg-slate-950 hover:bg-slate-800 text-amber-400 font-bold py-3.5 px-4 rounded-xl transition">
-              Invia tramite Email
-            </button>
-          </div>
+          <button type="submit" class="w-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold py-3.5 px-4 rounded-xl transition">
+            Invia Richiesta via Email
+          </button>
         </form>
-
-        <div id="quote-summary" class="hidden mt-6 p-5 rounded-2xl bg-amber-50 border border-amber-300 text-xs sm:text-sm text-slate-800 space-y-2">
-          <div class="font-bold text-slate-900">Messaggio preparato</div>
-          <p id="quote-summary-text" class="text-slate-700 whitespace-pre-line"></p>
-        </div>
       </div>
     </div>
   </section>
@@ -333,54 +333,5 @@
     </div>
   </footer>
 
-  <script>
-    const WHATSAPP_NUMBER = "393715132220";
-    const CONTACT_EMAIL = "edilcontrolsuite.support@gmail.com";
-
-    function sendViaChannel(channel) {
-      const nameEl = document.getElementById('q-name');
-      const cityEl = document.getElementById('q-city');
-      const contactEl = document.getElementById('q-contact');
-      const typeEl = document.getElementById('q-type');
-      const notesEl = document.getElementById('q-notes');
-      const privacyEl = document.getElementById('q-privacy');
-      const errorEl = document.getElementById('form-error');
-
-      if (!nameEl.value.trim() || !cityEl.value.trim() || !contactEl.value.trim() || !privacyEl.checked) {
-        errorEl.textContent = "Compila Nome/Azienda, Comune/Località, Email/Telefono e spunta la casella GDPR prima di inviare.";
-        errorEl.classList.remove('hidden');
-        return;
-      }
-
-      errorEl.classList.add('hidden');
-
-      const name = nameEl.value.trim();
-      const city = cityEl.value.trim();
-      const contact = contactEl.value.trim();
-      const type = typeEl.value;
-      const notes = notesEl.value.trim();
-
-      const fullMessage =
-        `Buongiorno ADRI Multiservizi Edili S.r.l.s., vorrei richiedere informazioni/preventivo:\n` +
-        `- Nominativo/Azienda: ${name}\n` +
-        `- Località/Trasferta: ${city}\n` +
-        `- Contatto: ${contact}\n` +
-        `- Servizio: ${type}\n` +
-        `- Note: ${notes || 'Nessuna nota aggiuntiva'}`;
-
-      document.getElementById('quote-summary-text').textContent = fullMessage;
-      document.getElementById('quote-summary').classList.remove('hidden');
-
-      if (channel === 'whatsapp') {
-        const cleanWhatsapp = WHATSAPP_NUMBER.replace(/[^0-9]/g, '');
-        const waUrl = `https://wa.me/${cleanWhatsapp}?text=${encodeURIComponent(fullMessage)}`;
-        window.open(waUrl, '_blank', 'noopener,noreferrer');
-      } else {
-        const subject = `Richiesta Preventivo/Info - ${type} (${city})`;
-        const mailUrl = `mailto:${encodeURIComponent(CONTACT_EMAIL)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(fullMessage)}`;
-        window.location.href = mailUrl;
-      }
-    }
-  </script>
 </body>
 </html>
