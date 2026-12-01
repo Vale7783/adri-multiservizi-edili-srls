@@ -40,24 +40,14 @@
     .btn-whatsapp { background: #22c55e; color: #052e16; }
     .btn-outline { border: 1px solid #475569; color: #f8fafc; background: transparent; }
     .hero { padding: 56px 0 44px; background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%); }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 28px;
-      align-items: start;
-    }
+    .hero-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; align-items: start; }
     .hero h1 { font-size: 2.1rem; line-height: 1.2; margin: 12px 0 14px; }
     .hero p { color: #cbd5e1; margin-bottom: 20px; }
     .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
     .pill {
-      display: inline-block;
-      background: rgba(251, 191, 36, 0.15);
-      color: #fde68a;
-      border: 1px solid rgba(251, 191, 36, 0.35);
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 600;
+      display: inline-block; background: rgba(251, 191, 36, 0.15); color: #fde68a;
+      border: 1px solid rgba(251, 191, 36, 0.35); padding: 5px 12px; border-radius: 999px;
+      font-size: 0.82rem; font-weight: 600;
     }
     .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 22px; }
     .card h2, .card h3 { color: #fbbf24; margin-bottom: 10px; }
@@ -65,8 +55,19 @@
     .section-title { font-size: 1.55rem; margin-bottom: 8px; color: #f8fafc; }
     .section-sub { color: #94a3b8; margin-bottom: 24px; }
     .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; }
     ul.clean { list-style: none; display: grid; gap: 8px; color: #cbd5e1; font-size: 0.94rem; }
     ul.clean li::before { content: "✓ "; color: #fbbf24; font-weight: bold; }
+    .ba-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+    .ba-box { position: relative; border-radius: 10px; overflow: hidden; background: #0f172a; border: 1px solid #334155; aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; }
+    .ba-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ba-badge {
+      position: absolute; top: 8px; left: 8px; padding: 4px 10px; border-radius: 6px;
+      font-size: 0.75rem; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase;
+    }
+    .badge-prima { background: rgba(239, 68, 68, 0.9); color: #fff; }
+    .badge-dopo { background: rgba(34, 197, 94, 0.95); color: #052e16; }
+    .ba-placeholder { color: #64748b; font-size: 0.82rem; text-align: center; padding: 12px; }
     form { display: grid; gap: 12px; }
     input, textarea, select {
       width: 100%; padding: 11px 12px; border-radius: 8px; border: 1px solid #475569;
@@ -79,141 +80,4 @@
   </style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <div class="brand">
-        ADRI MULTISERVIZI EDILI S.R.L.S.
-        <span>Costruzioni • Ristrutturazioni • Property Management</span>
-      </div>
-      <div style="display:flex; gap:10px; flex-wrap:wrap;">
-        <a href="#preventivo" class="btn btn-primary">Richiedi Preventivo</a>
-        <a href="https://wa.me/393715132220" target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp Diretto</a>
-      </div>
-    </div>
-  </header>
-
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <span class="pill">Operativi a Poggio a Caiano, Prato, Firenze e in tutta la Toscana</span>
-        <h1>Costruzioni, ristrutturazioni edili e gestione cantieri chiavi in mano</h1>
-        <p>Interventi edili residenziali e commerciali, restauro conservativo, manutenzione ordinaria e straordinaria, opere in appalto e subappalto e servizi integrati di property management.</p>
-        <div class="hero-btns">
-          <a href="#preventivo" class="btn btn-primary">Sopralluogo e Preventivo</a>
-          <a href="#servizi" class="btn btn-outline">Scopri i Servizi</a>
-        </div>
-      </div>
-      <div class="card">
-        <h3>Riferimenti Aziendali</h3>
-        <ul class="clean">
-          <li><strong>Sede Legale:</strong> Via Giotto 12, 59016 Poggio a Caiano (PO)</li>
-          <li><strong>Partita IVA / C.F.:</strong> 02665880973</li>
-          <li><strong>REA:</strong> PO - 629038 (ATECO 41.00.00)</li>
-          <li><strong>Telefono / WhatsApp:</strong> +39 371 513 2220</li>
-          <li><strong>Email:</strong> edilcontrolsuite.support@gmail.com</li>
-          <li><strong>PEC:</strong> adrisrls@certificazioneposta.it</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="servizi">
-    <div class="container">
-      <h2 class="section-title">I Nostri Servizi Edili e Tecnici</h2>
-      <p class="section-sub">Soluzioni complete per privati, condomini, aziende e committenti in appalto o subappalto.</p>
-      <div class="grid-3">
-        <div class="card">
-          <h3>Costruzioni e Ristrutturazioni</h3>
-          <ul class="clean">
-            <li>Costruzione di edifici residenziali e non residenziali</li>
-            <li>Ristrutturazioni complete chiavi in mano</li>
-            <li>Restauro e risanamento conservativo</li>
-            <li>Opere murarie strutturali e divisorie</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Finiture, Manutenzioni e Impianti</h3>
-          <ul class="clean">
-            <li>Intonacatura, rasature e tinteggiature</li>
-            <li>Posa pavimenti e rivestimenti interni ed esterni</li>
-            <li>Manutenzione ordinaria e straordinaria</li>
-            <li>Coordinamento opere impiantistiche</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Appalti e Property Management</h3>
-          <ul class="clean">
-            <li>Lavori edili in appalto e subappalto</li>
-            <li>Gestione tecnica e manutentiva immobili</li>
-            <li>Pronto intervento e verifiche periodiche</li>
-            <li>Operatività in Toscana e in trasferta</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="preventivo">
-    <div class="container">
-      <div class="card">
-        <h2>Richiedi un Sopralluogo o Preventivo</h2>
-        <p class="section-sub">Compila i campi per inviare la richiesta via email oppure direttamente su WhatsApp.</p>
-        <form id="contactForm" action="https://formsubmit.co/edilcontrolsuite.support@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="Nuova richiesta preventivo - ADRI Multiservizi Edili S.r.l.s." />
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="text" id="nome" name="Nome" placeholder="Nome e Cognome / Azienda" required />
-          <input type="email" id="email" name="Email" placeholder="La tua Email" required />
-          <input type="tel" id="telefono" name="Telefono" placeholder="Telefono" required />
-          <input type="text" id="localita" name="Localita" placeholder="Comune / Zona dell'intervento" required />
-          <textarea id="messaggio" name="Messaggio" rows="4" placeholder="Descrivi brevemente i lavori richiesti" required></textarea>
-          <label class="check">
-            <input type="checkbox" id="privacy" required />
-            <span>Acconsento al trattamento dei dati personali ai sensi del Regolamento UE 2016/679 (GDPR) per ricevere risposta alla richiesta.</span>
-          </label>
-          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:6px;">
-            <button type="submit" class="btn btn-primary">Invia via Email</button>
-            <button type="button" id="waBtn" class="btn btn-whatsapp">Invia su WhatsApp</button>
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="container footer-grid">
-      <div>
-        <strong>ADRI MULTISERVIZI EDILI SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA</strong><br />
-        Via Giotto 12, 59016 Poggio a Caiano (PO)<br />
-        C.F. e P.IVA: 02665880973 • REA: PO - 629038
-      </div>
-      <div>
-        Tel / WhatsApp: +39 371 513 2220<br />
-        Email: edilcontrolsuite.support@gmail.com<br />
-        PEC: adrisrls@certificazioneposta.it
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById("waBtn").addEventListener("click", function () {
-      const nome = document.getElementById("nome").value.trim();
-      const tel = document.getElementById("telefono").value.trim();
-      const loc = document.getElementById("localita").value.trim();
-      const msg = document.getElementById("messaggio").value.trim();
-      const privacy = document.getElementById("privacy").checked;
-      if (!nome || !loc || !msg || !privacy) {
-        alert("Compila nome, località, descrizione lavori e spunta il consenso privacy prima di inviare su WhatsApp.");
-        return;
-      }
-      const text = encodeURIComponent(
-        "Richiesta preventivo ADRI Multiservizi Edili S.r.l.s.\n" +
-        "Nome: " + nome + "\n" +
-        "Telefono: " + (tel || "Non indicato") + "\n" +
-        "Località: " + loc + "\n" +
-        "Lavori: " + msg
-      );
-      window.open("https://wa.me/393715132220?text=" + text, "_blank");
-    });
-  </script>
-</body>
-</html>
+  <header
