@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ADRI Multiservizi Edili S.r.l.s. | Costruzioni, Ristrutturazioni e Property Management</title>
-  <meta name="description" content="ADRI Multiservizi Edili S.r.l.s. - Costruzioni edili, ristrutturazioni, restauro, impianti e property management a Poggio a Caiano, Prato, Firenze, Verona e in trasferta." />
+  <meta name="description" content="ADRI Multiservizi Edili S.r.l.s. - Costruzioni edili, ristrutturazioni, facciate, tetto e cappotto termico, property management a Poggio a Caiano, Prato, Firenze, Verona e in trasferta." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -71,16 +71,13 @@
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; }
     ul.clean { list-style: none; display: grid; gap: 8px; color: #cbd5e1; font-size: 0.94rem; }
     ul.clean li::before { content: "✓ "; color: #fbbf24; font-weight: bold; }
-    .ba-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
-    .ba-box { position: relative; border-radius: 10px; overflow: hidden; background: #0f172a; border: 1px solid #334155; aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; }
-    .ba-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .ba-badge {
-      position: absolute; top: 8px; left: 8px; padding: 4px 10px; border-radius: 6px;
-      font-size: 0.75rem; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase;
+    .ba-frame {
+      position: relative; border-radius: 10px; overflow: hidden; background: #0f172a;
+      border: 1px solid #334155; aspect-ratio: 16/9; display: flex; align-items: center;
+      justify-content: center; margin-bottom: 14px;
     }
-    .badge-prima { background: rgba(239, 68, 68, 0.9); color: #fff; }
-    .badge-dopo { background: rgba(34, 197, 94, 0.95); color: #052e16; }
-    .ba-placeholder { color: #64748b; font-size: 0.82rem; text-align: center; padding: 12px; }
+    .ba-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ba-placeholder { color: #64748b; font-size: 0.84rem; text-align: center; padding: 14px; }
     form { display: grid; gap: 12px; }
     input, textarea, select {
       width: 100%; padding: 11px 12px; border-radius: 8px; border: 1px solid #475569;
@@ -172,57 +169,46 @@
   <section id="lavori">
     <div class="container">
       <h2 class="section-title">I Nostri Lavori: Prima e Dopo</h2>
-      <p class="section-sub">Confronto fotografico tra stato iniziale e risultato finale. Carica i file immagine nel repository per mostrarli o aggiungi nuove coppie in fondo alla griglia.</p>
+      <p class="section-sub">Confronto fotografico tra stato iniziale e risultato finale.</p>
       <div class="grid-2" id="galleryGrid">
+        <!-- Scheda 1: Bagno (Tua foto originale) -->
         <div class="card">
-          <div class="ba-pair">
-            <div class="ba-box">
-              <span class="ba-badge badge-prima">Prima</span>
-              <img src="prima1.jpg" alt="Stato iniziale cantiere prima dei lavori" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-              <div class="ba-placeholder" style="display:none;">File previsto: <strong>prima1.jpg</strong></div>
-            </div>
-            <div class="ba-box">
-              <span class="ba-badge badge-dopo">Dopo</span>
-              <img src="dopo1.jpg" alt="Risultato finale ristrutturazione completata" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-              <div class="ba-placeholder" style="display:none;">File previsto: <strong>dopo1.jpg</strong></div>
-            </div>
+          <div class="ba-frame">
+            <img src="Gemini_Generated_Image_4wpwjz4wpwjz4wpw.jpeg" alt="Rifacimento completo bagno prima e dopo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="ba-placeholder" style="display:none;">File previsto: <strong>Gemini_Generated_Image_4wpwjz4wpwjz4wpw.jpeg</strong></div>
           </div>
-          <h3>Ristrutturazione Interna e Finiture</h3>
-          <p style="color:#cbd5e1; font-size:0.92rem;">Rifacimento intonaci, rasatura pareti, posa nuova pavimentazione e tinteggiatura completa.</p>
+          <h3>Rifacimento Bagno e Rivestimenti</h3>
+          <p style="color:#cbd5e1; font-size:0.92rem;">Demolizione vecchi rivestimenti, posa nuove piastrelle, sanitari moderni, box doccia e finiture complete.</p>
         </div>
 
+        <!-- Scheda 2: Interni (Tua foto originale) -->
         <div class="card">
-          <div class="ba-pair">
-            <div class="ba-box">
-              <span class="ba-badge badge-prima">Prima</span>
-              <img src="prima2.jpg" alt="Ambiente o parete prima del ripristino" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-              <div class="ba-placeholder" style="display:none;">File previsto: <strong>prima2.jpg</strong></div>
-            </div>
-            <div class="ba-box">
-              <span class="ba-badge badge-dopo">Dopo</span>
-              <img src="dopo2.jpg" alt="Risultato finale dopo l'intervento edile" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-              <div class="ba-placeholder" style="display:none;">File previsto: <strong>dopo2.jpg</strong></div>
-            </div>
+          <div class="ba-frame">
+            <img src="Gemini_Generated_Image_h3rysqh3rysqh3ry.jpeg" alt="Ristrutturazione interni e pavimentazione prima e dopo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="ba-placeholder" style="display:none;">File previsto: <strong>Gemini_Generated_Image_h3rysqh3rysqh3ry.jpeg</strong></div>
           </div>
-          <h3>Manutenzione Straordinaria e Rivestimenti</h3>
-          <p style="color:#cbd5e1; font-size:0.92rem;">Risanamento murario, impermeabilizzazione e posa rivestimenti ad alta resistenza.</p>
+          <h3>Ristrutturazione Interni e Ambienti</h3>
+          <p style="color:#cbd5e1; font-size:0.92rem;">Recupero completo degli ambienti interni, nuova pavimentazione, controsoffitti e finiture moderne.</p>
         </div>
 
+        <!-- Scheda 3: Facciate Interne (Foto generata) -->
         <div class="card">
-          <div class="ba-pair">
-            <div class="ba-box">
-              <span class="ba-badge badge-prima">Prima</span>
-              <img src="prima3.jpg" alt="Locale prima della riqualificazione" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-              <div class="ba-placeholder" style="display:none;">File previsto: <strong>prima3.jpg</strong></div>
-            </div>
-            <div class="ba-box">
-              <span class="ba-badge badge-dopo">Dopo</span>
-              <img src="dopo3.jpg" alt="Locale riqualificato chiavi in mano" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-              <div class="ba-placeholder" style="display:none;">File previsto: <strong>dopo3.jpg</strong></div>
-            </div>
+          <div class="ba-frame">
+            <img src="facciate-interne-adri.jpg" alt="Riqualificazione facciate interne prima e dopo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="ba-placeholder" style="display:none;">File previsto: <strong>facciate-interne-adri.jpg</strong></div>
           </div>
-          <h3>Riqualificazione Chiavi in Mano</h3>
-          <p style="color:#cbd5e1; font-size:0.92rem;">Opere murarie divisorie, adeguamento impiantistico e consegna immobile pronto all'uso.</p>
+          <h3>Facciate Interne e Riqualificazione</h3>
+          <p style="color:#cbd5e1; font-size:0.92rem;">Rifacimento intonaci, tinteggiatura e messa in sicurezza di facciate e ballatoi interni.</p>
+        </div>
+
+        <!-- Scheda 4: Tetto e Cappotto (Foto generata) -->
+        <div class="card">
+          <div class="ba-frame">
+            <img src="tetto-cappotto-adri.jpg" alt="Rifacimento tetto e isolamento con cappotto prima e dopo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div class="ba-placeholder" style="display:none;">File previsto: <strong>tetto-cappotto-adri.jpg</strong></div>
+          </div>
+          <h3>Copertura Tetto e Isolamento / Cappotto</h3>
+          <p style="color:#cbd5e1; font-size:0.92rem;">Rifacimento e messa in sicurezza della copertura con isolamento termico per maggiore efficienza energetica.</p>
         </div>
       </div>
     </div>
