@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ADRI Multiservizi Edili S.r.l.s. | Costruzioni, Ristrutturazioni e Property Management</title>
-  <meta name="description" content="ADRI Multiservizi Edili S.r.l.s. - Costruzioni edili, ristrutturazioni, restauro, impianti e property management a Poggio a Caiano, Prato, Firenze e in tutta la Toscana." />
+  <meta name="description" content="ADRI Multiservizi Edili S.r.l.s. - Costruzioni edili, ristrutturazioni, restauro, impianti e property management a Poggio a Caiano, Prato, Firenze, Verona e in trasferta." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -24,7 +24,20 @@
       "postalCode": "59016",
       "addressCountry": "IT"
     },
-    "areaServed": ["Poggio a Caiano", "Prato", "Firenze", "Toscana", "Italia"]
+    "department": [
+      {
+        "@type": "Organization",
+        "name": "ADRI Multiservizi Edili S.r.l.s. - Sede Operativa Verona",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Verona",
+          "addressRegion": "VR",
+          "addressCountry": "IT"
+        },
+        "telephone": "+39 371 513 2220"
+      }
+    ],
+    "areaServed": ["Poggio a Caiano", "Prato", "Firenze", "Verona", "Veneto", "Toscana", "Italia"]
   }
   </script>
   <style>
@@ -80,4 +93,203 @@
   </style>
 </head>
 <body>
-  <header
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        ADRI MULTISERVIZI EDILI S.R.L.S.
+        <span>Costruzioni • Ristrutturazioni • Property Management</span>
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="#lavori" class="btn btn-outline">Prima e Dopo</a>
+        <a href="#preventivo" class="btn btn-primary">Richiedi Preventivo</a>
+        <a href="https://wa.me/393715132220" target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp Diretto</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill">Sede a Poggio a Caiano • Operativa a Verona, Prato, Firenze e in trasferta</span>
+        <h1>Costruzioni, ristrutturazioni edili e gestione cantieri chiavi in mano</h1>
+        <p>Interventi edili residenziali e commerciali, restauro conservativo, manutenzione ordinaria e straordinaria, opere in appalto e subappalto e servizi integrati di property management.</p>
+        <div class="hero-btns">
+          <a href="#preventivo" class="btn btn-primary">Sopralluogo e Preventivo</a>
+          <a href="#lavori" class="btn btn-outline">Guarda Prima e Dopo</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Sedi e Riferimenti Aziendali</h3>
+        <ul class="clean">
+          <li><strong>Sede Legale:</strong> Via Giotto 12, 59016 Poggio a Caiano (PO)</li>
+          <li><strong>Sede Operativa Secondaria:</strong> Verona (VR)</li>
+          <li><strong>Partita IVA / C.F.:</strong> 02665880973</li>
+          <li><strong>REA:</strong> PO - 629038 (ATECO 41.00.00)</li>
+          <li><strong>Telefono / WhatsApp:</strong> +39 371 513 2220</li>
+          <li><strong>Email:</strong> edilcontrolsuite.support@gmail.com</li>
+          <li><strong>PEC:</strong> adrisrls@certificazioneposta.it</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="servizi">
+    <div class="container">
+      <h2 class="section-title">I Nostri Servizi Edili e Tecnici</h2>
+      <p class="section-sub">Soluzioni complete per privati, condomini, aziende e committenti in appalto o subappalto.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Costruzioni e Ristrutturazioni</h3>
+          <ul class="clean">
+            <li>Costruzione di edifici residenziali e non residenziali</li>
+            <li>Ristrutturazioni complete chiavi in mano</li>
+            <li>Restauro e risanamento conservativo</li>
+            <li>Opere murarie strutturali e divisorie</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Finiture, Manutenzioni e Impianti</h3>
+          <ul class="clean">
+            <li>Intonacatura, rasature e tinteggiature</li>
+            <li>Posa pavimenti e rivestimenti interni ed esterni</li>
+            <li>Manutenzione ordinaria e straordinaria</li>
+            <li>Coordinamento opere impiantistiche</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Appalti e Property Management</h3>
+          <ul class="clean">
+            <li>Lavori edili in appalto e subappalto</li>
+            <li>Gestione tecnica e manutentiva immobili</li>
+            <li>Pronto intervento e verifiche periodiche</li>
+            <li>Presenza a Poggio a Caiano, Verona e in trasferta</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lavori">
+    <div class="container">
+      <h2 class="section-title">I Nostri Lavori: Prima e Dopo</h2>
+      <p class="section-sub">Confronto fotografico tra stato iniziale e risultato finale. Carica i file immagine nel repository per mostrarli o aggiungi nuove coppie in fondo alla griglia.</p>
+      <div class="grid-2" id="galleryGrid">
+        <div class="card">
+          <div class="ba-pair">
+            <div class="ba-box">
+              <span class="ba-badge badge-prima">Prima</span>
+              <img src="prima1.jpg" alt="Stato iniziale cantiere prima dei lavori" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <div class="ba-placeholder" style="display:none;">File previsto: <strong>prima1.jpg</strong></div>
+            </div>
+            <div class="ba-box">
+              <span class="ba-badge badge-dopo">Dopo</span>
+              <img src="dopo1.jpg" alt="Risultato finale ristrutturazione completata" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <div class="ba-placeholder" style="display:none;">File previsto: <strong>dopo1.jpg</strong></div>
+            </div>
+          </div>
+          <h3>Ristrutturazione Interna e Finiture</h3>
+          <p style="color:#cbd5e1; font-size:0.92rem;">Rifacimento intonaci, rasatura pareti, posa nuova pavimentazione e tinteggiatura completa.</p>
+        </div>
+
+        <div class="card">
+          <div class="ba-pair">
+            <div class="ba-box">
+              <span class="ba-badge badge-prima">Prima</span>
+              <img src="prima2.jpg" alt="Ambiente o parete prima del ripristino" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <div class="ba-placeholder" style="display:none;">File previsto: <strong>prima2.jpg</strong></div>
+            </div>
+            <div class="ba-box">
+              <span class="ba-badge badge-dopo">Dopo</span>
+              <img src="dopo2.jpg" alt="Risultato finale dopo l'intervento edile" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <div class="ba-placeholder" style="display:none;">File previsto: <strong>dopo2.jpg</strong></div>
+            </div>
+          </div>
+          <h3>Manutenzione Straordinaria e Rivestimenti</h3>
+          <p style="color:#cbd5e1; font-size:0.92rem;">Risanamento murario, impermeabilizzazione e posa rivestimenti ad alta resistenza.</p>
+        </div>
+
+        <div class="card">
+          <div class="ba-pair">
+            <div class="ba-box">
+              <span class="ba-badge badge-prima">Prima</span>
+              <img src="prima3.jpg" alt="Locale prima della riqualificazione" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <div class="ba-placeholder" style="display:none;">File previsto: <strong>prima3.jpg</strong></div>
+            </div>
+            <div class="ba-box">
+              <span class="ba-badge badge-dopo">Dopo</span>
+              <img src="dopo3.jpg" alt="Locale riqualificato chiavi in mano" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <div class="ba-placeholder" style="display:none;">File previsto: <strong>dopo3.jpg</strong></div>
+            </div>
+          </div>
+          <h3>Riqualificazione Chiavi in Mano</h3>
+          <p style="color:#cbd5e1; font-size:0.92rem;">Opere murarie divisorie, adeguamento impiantistico e consegna immobile pronto all'uso.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="preventivo">
+    <div class="container">
+      <div class="card">
+        <h2>Richiedi un Sopralluogo o Preventivo</h2>
+        <p class="section-sub">Compila i campi per inviare la richiesta via email oppure direttamente su WhatsApp.</p>
+        <form id="contactForm" action="https://formsubmit.co/edilcontrolsuite.support@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nuova richiesta preventivo - ADRI Multiservizi Edili S.r.l.s." />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="text" id="nome" name="Nome" placeholder="Nome e Cognome / Azienda" required />
+          <input type="email" id="email" name="Email" placeholder="La tua Email" required />
+          <input type="tel" id="telefono" name="Telefono" placeholder="Telefono" required />
+          <input type="text" id="localita" name="Localita" placeholder="Comune / Zona dell'intervento (es. Verona, Prato, Firenze...)" required />
+          <textarea id="messaggio" name="Messaggio" rows="4" placeholder="Descrivi brevemente i lavori richiesti" required></textarea>
+          <label class="check">
+            <input type="checkbox" id="privacy" required />
+            <span>Acconsento al trattamento dei dati personali ai sensi del Regolamento UE 2016/679 (GDPR) per ricevere risposta alla richiesta.</span>
+          </label>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:6px;">
+            <button type="submit" class="btn btn-primary">Invia via Email</button>
+            <button type="button" id="waBtn" class="btn btn-whatsapp">Invia su WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong>ADRI MULTISERVIZI EDILI SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA</strong><br />
+        Sede Legale: Via Giotto 12, 59016 Poggio a Caiano (PO)<br />
+        Sede Operativa Secondaria: Verona (VR)<br />
+        C.F. e P.IVA: 02665880973 • REA: PO - 629038
+      </div>
+      <div>
+        Tel / WhatsApp: +39 371 513 2220<br />
+        Email: edilcontrolsuite.support@gmail.com<br />
+        PEC: adrisrls@certificazioneposta.it
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("waBtn").addEventListener("click", function () {
+      const nome = document.getElementById("nome").value.trim();
+      const tel = document.getElementById("telefono").value.trim();
+      const loc = document.getElementById("localita").value.trim();
+      const msg = document.getElementById("messaggio").value.trim();
+      const privacy = document.getElementById("privacy").checked;
+      if (!nome || !loc || !msg || !privacy) {
+        alert("Compila nome, località, descrizione lavori e spunta il consenso privacy prima di inviare su WhatsApp.");
+        return;
+      }
+      const text = encodeURIComponent(
+        "Richiesta preventivo ADRI Multiservizi Edili S.r.l.s.\n" +
+        "Nome: " + nome + "\n" +
+        "Telefono: " + (tel || "Non indicato") + "\n" +
+        "Località: " + loc + "\n" +
+        "Lavori: " + msg
+      );
+      window.open("https://wa.me/393715132220?text=" + text, "_blank");
+    });
+  </script>
+</body>
+</html>
