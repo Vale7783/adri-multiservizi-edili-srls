@@ -12,6 +12,9 @@
     "name": "ADRI MULTISERVIZI EDILI SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA",
     "alternateName": "ADRI Multiservizi Edili S.r.l.s.",
     "url": "https://vale7783.github.io/adri-multiservizi-edili-srls/",
+    "sameAs": [
+      "https://vale7783.github.io/aura-commerce/"
+    ],
     "telephone": "+39 371 513 2220",
     "email": "edilcontrolsuite.support@gmail.com",
     "taxID": "02665880973",
@@ -42,16 +45,18 @@
   </script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; line-height: 1.6; }
     .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
     header { background: #1e293b; border-bottom: 1px solid #334155; padding: 18px 0; position: sticky; top: 0; z-index: 10; }
     .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
     .brand { font-weight: 800; font-size: 1.15rem; color: #fbbf24; letter-spacing: 0.4px; }
     .brand span { display: block; font-size: 0.78rem; color: #94a3b8; font-weight: 500; }
-    .btn { display: inline-block; padding: 11px 18px; border-radius: 8px; font-weight: 700; text-decoration: none; cursor: pointer; border: none; font-size: 0.95rem; }
+    .btn { display: inline-block; padding: 11px 18px; border-radius: 8px; font-weight: 700; text-decoration: none; cursor: pointer; border: none; font-size: 0.95rem; text-align: center; }
     .btn-primary { background: #fbbf24; color: #0f172a; }
     .btn-whatsapp { background: #22c55e; color: #052e16; }
     .btn-outline { border: 1px solid #475569; color: #f8fafc; background: transparent; }
+    .btn-aura { background: #2563eb; color: #ffffff; }
     .hero { padding: 56px 0 44px; background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%); }
     .hero-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; align-items: start; }
     .hero h1 { font-size: 2.1rem; line-height: 1.2; margin: 12px 0 14px; }
@@ -68,9 +73,13 @@
     .section-title { font-size: 1.55rem; margin-bottom: 8px; color: #f8fafc; }
     .section-sub { color: #94a3b8; margin-bottom: 24px; }
     .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
     ul.clean { list-style: none; display: grid; gap: 8px; color: #cbd5e1; font-size: 0.94rem; }
     ul.clean li::before { content: "✓ "; color: #fbbf24; font-weight: bold; }
+    .pkg-card { display: flex; flex-direction: column; justify-content: space-between; border-color: #475569; }
+    .pkg-price { font-size: 1.65rem; font-weight: 800; color: #ffffff; margin: 10px 0; }
+    .pkg-price span { font-size: 0.85rem; font-weight: 500; color: #94a3b8; }
+    .pkg-tag { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 3px 9px; border-radius: 6px; background: rgba(37, 99, 235, 0.25); color: #93c5fd; margin-bottom: 8px; }
     .ba-frame {
       position: relative; border-radius: 10px; overflow: hidden; background: #0f172a;
       border: 1px solid #334155; aspect-ratio: 16/9; display: flex; align-items: center;
@@ -97,9 +106,11 @@
         <span>Costruzioni • Ristrutturazioni • Property Management</span>
       </div>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="#pacchetti-rapidi" class="btn btn-outline">Pacchetti Rapidi</a>
         <a href="#lavori" class="btn btn-outline">Prima e Dopo</a>
+        <a href="https://vale7783.github.io/aura-commerce/#servizi-edili" target="_blank" rel="noopener" class="btn btn-aura">Vetrina Aura Commerce</a>
         <a href="#preventivo" class="btn btn-primary">Richiedi Preventivo</a>
-        <a href="https://wa.me/393715132220" target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp Diretto</a>
+        <a href="https://wa.me/393715132220" target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp</a>
       </div>
     </div>
   </header>
@@ -112,6 +123,7 @@
         <p>Interventi edili residenziali e commerciali, restauro conservativo, manutenzione ordinaria e straordinaria, opere in appalto e subappalto e servizi integrati di property management.</p>
         <div class="hero-btns">
           <a href="#preventivo" class="btn btn-primary">Sopralluogo e Preventivo</a>
+          <a href="https://vale7783.github.io/aura-commerce/#servizi-edili" target="_blank" rel="noopener" class="btn btn-aura">Vetrina Servizi Rapidi (Aura Commerce)</a>
           <a href="#lavori" class="btn btn-outline">Guarda Prima e Dopo</a>
         </div>
       </div>
@@ -125,6 +137,7 @@
           <li><strong>Telefono / WhatsApp:</strong> +39 371 513 2220</li>
           <li><strong>Email:</strong> edilcontrolsuite.support@gmail.com</li>
           <li><strong>PEC:</strong> adrisrls@certificazioneposta.it</li>
+          <li><strong>Vetrina Digitale Partner:</strong> <a href="https://vale7783.github.io/aura-commerce/" target="_blank" rel="noopener" style="color:#93c5fd; text-decoration:underline;">Aura Commerce</a></li>
         </ul>
       </div>
     </div>
@@ -166,10 +179,93 @@
     </div>
   </section>
 
+  <!-- SEZIONE COLLEGATA CON AURA COMMERCE: PACCHETTI RAPIDI -->
+  <section id="pacchetti-rapidi" style="background: rgba(30, 41, 59, 0.45); border-top: 1px solid #1e293b; border-bottom: 1px solid #1e293b;">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:14px; margin-bottom:24px;">
+        <div>
+          <h2 class="section-title">Pacchetti Tecnici &amp; Interventi Rapidi</h2>
+          <p class="section-sub" style="margin-bottom:0;">Tariffe chiare per sopralluoghi, check-up immobiliari e pronto intervento. Prenotabili direttamente su WhatsApp o sulla nostra vetrina <strong>Aura Commerce</strong>.</p>
+        </div>
+        <a href="https://vale7783.github.io/aura-commerce/#servizi-edili" target="_blank" rel="noopener" class="btn btn-aura">Apri Catalogo su Aura Commerce →</a>
+      </div>
+
+      <div class="grid-2">
+        <div class="card pkg-card">
+          <div>
+            <span class="pkg-tag">SCONTABILE AL 100%</span>
+            <h3>1. Sopralluogo Tecnico &amp; Stima Lavori</h3>
+            <div class="pkg-price">€ 90 <span>+ IVA (scontabile dai lavori)</span></div>
+            <ul class="clean">
+              <li>Uscita tecnica in cantiere o immobile (Toscana / Verona)</li>
+              <li>Rilievo misure, analisi fattibilità e preventivo dedicato</li>
+              <li><strong>Importo interamente detratto</strong> in caso di accettazione dei lavori</li>
+            </ul>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:18px;">
+            <a href="https://wa.me/393715132220?text=Buongiorno%20ADRI%20Multiservizi%20Edili%2C%20vorrei%20prenotare%20il%20Sopralluogo%20Tecnico%20(%E2%82%AC%2090%20%2B%20IVA)." target="_blank" rel="noopener" class="btn btn-primary" style="flex:1;">Prenota su WhatsApp</a>
+            <a href="https://vale7783.github.io/aura-commerce/#servizi-edili" target="_blank" rel="noopener" class="btn btn-outline">Scheda Aura Commerce</a>
+          </div>
+        </div>
+
+        <div class="card pkg-card">
+          <div>
+            <span class="pkg-tag">REPORT FOTOGRAFICO INCLUSO</span>
+            <h3>2. Check-up Completo Immobile &amp; Copertura</h3>
+            <div class="pkg-price">€ 250 <span>+ IVA</span></div>
+            <ul class="clean">
+              <li>Ispezione approfondita di tetto, grondaie, facciate e intonaci</li>
+              <li>Verifica infiltrazioni, umidità e criticità strutturali visibili</li>
+              <li>Consegna report fotografico dettagliato con priorità d'intervento</li>
+            </ul>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:18px;">
+            <a href="https://wa.me/393715132220?text=Buongiorno%20ADRI%20Multiservizi%20Edili%2C%20vorrei%20prenotare%20il%20Check-up%20Completo%20Immobile%20(%E2%82%AC%20250%20%2B%20IVA)." target="_blank" rel="noopener" class="btn btn-primary" style="flex:1;">Prenota su WhatsApp</a>
+            <a href="https://vale7783.github.io/aura-commerce/#servizi-edili" target="_blank" rel="noopener" class="btn btn-outline">Scheda Aura Commerce</a>
+          </div>
+        </div>
+
+        <div class="card pkg-card">
+          <div>
+            <span class="pkg-tag">LUN–VEN • ORARIO LAVORATIVO</span>
+            <h3>3. Pronto Intervento &amp; Piccole Riparazioni</h3>
+            <div class="pkg-price">€ 300 <span>+ IVA (materiali esclusi)</span></div>
+            <ul class="clean">
+              <li>Uscita prioritaria di operatore qualificato fino a 4 ore</li>
+              <li>Ripristini murari, sigillature, piccole rasature e rivestimenti</li>
+              <li>Materiali specifici contabilizzati a parte in base all'intervento</li>
+            </ul>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:18px;">
+            <a href="https://wa.me/393715132220?text=Buongiorno%20ADRI%20Multiservizi%20Edili%2C%20richiedo%20un%20Pronto%20Intervento%20Lun-Ven%20(%E2%82%AC%20300%20%2B%20IVA)." target="_blank" rel="noopener" class="btn btn-primary" style="flex:1;">Richiedi Intervento</a>
+            <a href="https://vale7783.github.io/aura-commerce/#servizi-edili" target="_blank" rel="noopener" class="btn btn-outline">Scheda Aura Commerce</a>
+          </div>
+        </div>
+
+        <div class="card pkg-card">
+          <div>
+            <span class="pkg-tag" style="background: rgba(239, 68, 68, 0.25); color: #fca5a5;">REPERIBILITÀ STRAORDINARIA</span>
+            <h3>4. Urgenze H24 / Weekend e Festivi</h3>
+            <div class="pkg-price">€ 450 <span>+ IVA (materiali esclusi)</span></div>
+            <ul class="clean">
+              <li>Uscita urgente sera/notte, sabato, domenica e festivi</li>
+              <li>Messa in sicurezza immediata per infiltrazioni, distacchi o danni</li>
+              <li>Fino a 3–4 ore di intervento tecnico (materiali/noli a parte)</li>
+            </ul>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:18px;">
+            <a href="https://wa.me/393715132220?text=URGENTE%20ADRI%20Multiservizi%20Edili%3A%20richiedo%20intervento%20urgente%20fuori%20orario%2Fweekend%20(%E2%82%AC%20450%20%2B%20IVA)." target="_blank" rel="noopener" class="btn btn-whatsapp" style="flex:1;">Chiama / WhatsApp Urgente</a>
+            <a href="https://vale7783.github.io/aura-commerce/#servizi-edili" target="_blank" rel="noopener" class="btn btn-outline">Scheda Aura Commerce</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="lavori">
     <div class="container">
       <h2 class="section-title">I Nostri Lavori: Prima e Dopo</h2>
-      <p class="section-sub">Confronto fotografico tra stato iniziale e risultato finale. Per aggiungere altre schede basta duplicare un blocco <code>.card</code> dentro <code>#galleryGrid</code>.</p>
+      <p class="section-sub">Confronto fotografico tra stato iniziale e risultato finale.</p>
       <div class="grid-2" id="galleryGrid">
         <!-- Scheda 1: Bagno -->
         <div class="card">
@@ -217,16 +313,23 @@
   <section id="preventivo">
     <div class="container">
       <div class="card">
-        <h2>Richiedi un Sopralluogo o Preventivo</h2>
-        <p class="section-sub">Compila i campi per inviare la richiesta via email oppure direttamente su WhatsApp.</p>
+        <h2>Richiedi una Valutazione Tecnica o Sopralluogo</h2>
+        <p class="section-sub">Per ristrutturazioni complete, appalti o interventi su misura compila i campi qui sotto per ricevere una proposta dedicata.</p>
         <form id="contactForm" action="https://formsubmit.co/edilcontrolsuite.support@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="Nuova richiesta preventivo - ADRI Multiservizi Edili S.r.l.s." />
+          <input type="hidden" name="_subject" value="Nuova richiesta contatto - ADRI Multiservizi Edili S.r.l.s." />
           <input type="hidden" name="_captcha" value="false" />
           <input type="text" id="nome" name="Nome" placeholder="Nome e Cognome / Azienda" required />
           <input type="email" id="email" name="Email" placeholder="La tua Email" required />
           <input type="tel" id="telefono" name="Telefono" placeholder="Telefono" required />
           <input type="text" id="localita" name="Localita" placeholder="Comune / Zona dell'intervento (es. Verona, Prato, Firenze...)" required />
-          <textarea id="messaggio" name="Messaggio" rows="4" placeholder="Descrivi brevemente i lavori richiesti" required></textarea>
+          <select id="tipologia" name="Tipologia_Richiesta">
+            <option value="Ristrutturazione / Lavori su misura">Ristrutturazione / Lavori su misura (da valutare con sopralluogo)</option>
+            <option value="Sopralluogo Tecnico (€ 90 + IVA scontabile)">Sopralluogo Tecnico (€ 90 + IVA - scontabile al 100%)</option>
+            <option value="Check-up Immobile & Copertura (€ 250 + IVA)">Check-up Completo Immobile &amp; Copertura (€ 250 + IVA)</option>
+            <option value="Pronto Intervento Lun-Ven (€ 300 + IVA)">Pronto Intervento &amp; Piccole Riparazioni (€ 300 + IVA)</option>
+            <option value="Urgenza H24 / Weekend (€ 450 + IVA)">Urgenza H24 / Weekend e Festivi (€ 450 + IVA)</option>
+          </select>
+          <textarea id="messaggio" name="Messaggio" rows="4" placeholder="Descrivi brevemente i lavori o l'intervento richiesto" required></textarea>
           <label class="check">
             <input type="checkbox" id="privacy" required />
             <span>Acconsento al trattamento dei dati personali ai sensi del Regolamento UE 2016/679 (GDPR) per ricevere risposta alla richiesta.</span>
@@ -234,6 +337,7 @@
           <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:6px;">
             <button type="submit" class="btn btn-primary">Invia via Email</button>
             <button type="button" id="waBtn" class="btn btn-whatsapp">Invia su WhatsApp</button>
+            <a href="https://vale7783.github.io/aura-commerce/#servizi-edili" target="_blank" rel="noopener" class="btn btn-aura">Vai alla Vetrina Aura Commerce</a>
           </div>
         </form>
       </div>
@@ -251,7 +355,8 @@
       <div>
         Tel / WhatsApp: +39 371 513 2220<br />
         Email: edilcontrolsuite.support@gmail.com<br />
-        PEC: adrisrls@certificazioneposta.it
+        PEC: adrisrls@certificazioneposta.it<br />
+        Vetrina Servizi Partner: <a href="https://vale7783.github.io/aura-commerce/" target="_blank" rel="noopener" style="color:#93c5fd; text-decoration:underline;">https://vale7783.github.io/aura-commerce/</a>
       </div>
     </div>
   </footer>
@@ -261,6 +366,7 @@
       const nome = document.getElementById("nome").value.trim();
       const tel = document.getElementById("telefono").value.trim();
       const loc = document.getElementById("localita").value.trim();
+      const tip = document.getElementById("tipologia").value;
       const msg = document.getElementById("messaggio").value.trim();
       const privacy = document.getElementById("privacy").checked;
       if (!nome || !loc || !msg || !privacy) {
@@ -268,11 +374,12 @@
         return;
       }
       const text = encodeURIComponent(
-        "Richiesta preventivo ADRI Multiservizi Edili S.r.l.s.\n" +
+        "Richiesta ADRI Multiservizi Edili S.r.l.s.\n" +
         "Nome: " + nome + "\n" +
         "Telefono: " + (tel || "Non indicato") + "\n" +
         "Località: " + loc + "\n" +
-        "Lavori: " + msg
+        "Servizio: " + tip + "\n" +
+        "Dettagli: " + msg
       );
       window.open("https://wa.me/393715132220?text=" + text, "_blank");
     });
